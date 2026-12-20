@@ -36,11 +36,11 @@ Avaliador(a): Amanda Silva
 ## Lighthouse (Acessibilidade, Desktop)
 
 - Antes dos consertos: 47
-- Depois do Passo A6: __
-- Depois do Passo A7: __
-- Depois do Passo A8: __
+- Depois do Passo A6: 93
+- Depois do Passo A7: 100
+- Depois do Passo A8: 100
 
 ## Teste do teclado
 
-- Antes: consegui cadastrar um cliente só com o teclado? __
-- Depois: __
+- Antes: consegui cadastrar um cliente só com o teclado? não
+- Depois: consegui cadastrar um cliente só com o teclado? sim
