@@ -155,7 +155,7 @@
 ## Lighthouse (Acessibilidade, Desktop)
 
 - Antes das correções: 95 / 100 ![Lighthouse antes](docs/s6/lighthouse-antes.png)
-- Depois das correções: __ / 100 ![Lighthouse depois](docs/s6/lighthouse-depois.png)
+- Depois das correções: 100 / 100 ![Lighthouse depois](docs/s6/lighthouse-depois.png)
 
 ## Correções feitas
 
