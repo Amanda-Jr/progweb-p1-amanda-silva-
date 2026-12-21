@@ -89,3 +89,22 @@ tr.editando > td {
   color: #4a3008;
   font-weight: 600;
 }
+
+
+.btn-outline-primary {
+  --bs-btn-color: #a52834;
+  --bs-btn-border-color: #a52834;
+}
+
+.btn-outline-danger {
+  --bs-btn-color: #a52834;
+  --bs-btn-border-color: #a52834;
+  --bs-btn-hover-bg: #a52834;
+  --bs-btn-hover-border-color: #a52834;
+  --bs-btn-hover-color: #fff;
+  --bs-btn-active-bg: #842029;
+  --bs-btn-active-border-color: #842029;
+  --bs-btn-active-color: #fff;
+}
+
+footer, .text-muted { color: #5f4a3b !important; }
