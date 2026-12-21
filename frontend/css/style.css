@@ -33,24 +33,19 @@ header.bg-primary {
 
 /* Botões nas cores da paleta */
 .btn-primary {
-  --bs-btn-bg: #c8553d;
-  --bs-btn-border-color: #c8553d;
-  --bs-btn-hover-bg: #a8432e;
-  --bs-btn-hover-border-color: #a8432e;
-  --bs-btn-active-bg: #8f3826;
-  --bs-btn-active-border-color: #8f3826;
-  --bs-btn-disabled-bg: #c8553d;
-  --bs-btn-disabled-border-color: #c8553d;
+  --bs-btn-bg: #a8432e;
+  --bs-btn-border-color: #a8432e;
+  --bs-btn-hover-bg: #8f3826;
+  --bs-btn-hover-border-color: #8f3826;
+  --bs-btn-active-bg: #7a2f20;
+  --bs-btn-active-border-color: #7a2f20;
+  --bs-btn-disabled-bg: #a8432e;
+  --bs-btn-disabled-border-color: #a8432e;
 }
 .btn-outline-primary {
-  --bs-btn-color: #c8553d;
-  --bs-btn-border-color: #c8553d;
-  --bs-btn-hover-bg: #c8553d;
-  --bs-btn-hover-border-color: #c8553d;
-  --bs-btn-active-bg: #a8432e;
-  --bs-btn-active-border-color: #a8432e;
+  --bs-btn-color: #8f3826;
+  --bs-btn-border-color: #8f3826;
 }
-
 /* Cards mais suaves, estilo ficha de receita */
 .card {
   border: 1px solid #ecdcc8;
@@ -72,7 +67,7 @@ header.bg-primary {
   font-size: 0.8rem;
   letter-spacing: 0.05em;
   text-transform: uppercase;
-  color: #8a6f5c;
+  color: #5f4a3b;
   border-bottom-color: #e3cba8;
 }
 
@@ -91,6 +86,6 @@ tr.editando > td {
 /* Badge de categoria (usado no passo 3) */
 .badge-categoria {
   background-color: #f3d9a4;
-  color: #6b4a14;
+  color: #4a3008;
   font-weight: 600;
 }
