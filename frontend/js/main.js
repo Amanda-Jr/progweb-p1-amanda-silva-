@@ -6,6 +6,14 @@ import { categoriaView } from './ui/categoriaView.js';
 import { receitaView } from './ui/receitaView.js';
 import { aviso } from './ui/aviso.js';
 
+// Depois de uma ação, leva a tela e o foco até o aviso de resultado.
+function focarAviso() {
+  const el = document.querySelector('#aviso');
+  if (!el) return;
+  el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  el.focus({ preventScroll: true });
+}
+
 // ===================== CATEGORIAS =====================
 const categorias = criarStore({
   status: 'carregando', // 'carregando' | 'erro' | 'vazio' | 'sucesso'
@@ -25,6 +33,7 @@ async function carregarCategorias() {
     categorias.set({ status: lista.length ? 'sucesso' : 'vazio', categorias: lista });
   } catch (e) {
     categorias.set({ status: 'erro', erro: e.message });
+    focarAviso();
   }
 }
 
@@ -40,8 +49,10 @@ async function salvarCategoria(dados) {
     categoriaView.limparForm();
     categorias.set({ editandoId: null });
     await carregarCategorias();
+    focarAviso();
   } catch (e) {
     aviso.erro(e.message); // o formulário fica como está, para corrigir
+    focarAviso();
   } finally {
     categorias.set({ salvando: false });
   }
@@ -66,8 +77,10 @@ async function removerCategoria(id) {
     aviso.sucesso('Categoria removida.');
     if (categorias.get().editandoId === id) cancelarEdicaoCategoria();
     await carregarCategorias();
+    focarAviso();
   } catch (e) {
     aviso.erro(e.message);
+    focarAviso();
   }
 }
 
@@ -102,6 +115,7 @@ async function carregarReceitas() {
     receitas.set({ status: lista.length ? 'sucesso' : 'vazio', receitas: lista });
   } catch (e) {
     receitas.set({ status: 'erro', erro: e.message });
+    focarAviso();
   }
 }
 
@@ -117,8 +131,10 @@ async function salvarReceita(dados) {
     receitaView.limparForm();
     receitas.set({ editandoId: null });
     await carregarReceitas();
+    focarAviso();
   } catch (e) {
     aviso.erro(e.message); // inclui o 422 da API; o formulário fica como está
+    focarAviso();
   } finally {
     receitas.set({ salvando: false });
   }
@@ -143,8 +159,10 @@ async function removerReceita(id) {
     aviso.sucesso('Receita removida.');
     if (receitas.get().editandoId === id) cancelarEdicaoReceita();
     await carregarReceitas();
+    focarAviso();
   } catch (e) {
     aviso.erro(e.message);
+    focarAviso();
   }
 }
 
